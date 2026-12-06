@@ -6,15 +6,18 @@
   },
   "license": "MIT",
   "dependencies": {
-    "deepslate": "^0.25.1",
-    "gl": "^8.0.2",
-    "jimp": "^0.22.7"
+    "deepslate": "^0.27.3",
+    "gl": "^8.1.6",
+    "jimp": "^2.3.0"
   },
   "devDependencies": {
-    "@types/gl": "^6.0.2"
+    "@types/gl": "^6.0.5"
   },
   "type": "module",
   "scripts": {
     "createIcons": "node src/createItemIcons.js"
+  },
+  "allowScripts": {
+    "gl@8.1.6": true
   }
 }

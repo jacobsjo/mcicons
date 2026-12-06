@@ -1,7 +1,7 @@
 import { BlockDefinition, BlockModel, Identifier, ItemRenderer, TextureAtlas, upperPowerOfTwo, ItemModel, jsonToNbt, ItemStack } from "deepslate";
 import createContext from "gl";
 
-import Jimp from "jimp";
+import { Jimp } from "jimp";
 
 const MCMETA = 'https://raw.githubusercontent.com/misode/mcmeta/'
 
